@@ -99,15 +99,6 @@
       },
       {
         "phases": {
-          "BED_MESH": 221
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795195144,
-        "total": 429,
-        "window": 1
-      },
-      {
-        "phases": {
           "BED_MESH": 273
         },
         "temp_bucket": 2,
@@ -188,6 +179,18 @@
         "timestamp": 1795991598,
         "total": 426,
         "window": 1
+      },
+      {
+        "heating": 224,
+        "phases": {
+          "BED_MESH": 81,
+          "HOMING": 37,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1795999951,
+        "total": 459,
+        "window": 1
       }
     ]
   },
@@ -197,7 +200,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"tower_with_seam_ABS_11m9s.gcode\",\"job_id\":\"000050\",\"object_height\":51.0,\"start_time\":1795999093.7556765}",
+        "last_occupied": "{\"filename\":\"tower_with_seam_ABS_11m9s.gcode\",\"job_id\":\"000051\",\"object_height\":51.0,\"start_time\":1795999492.0566957}",
         "outlines": "{\"filename\":\"tower_with_seam_ABS_11m9s.gcode\",\"objects\":[[[140.0,175.0],[175.0,140.0],[210.0,175.0],[210.0,209.8],[175.0,210.0],[140.0,209.8],[140.0,175.0]]]}"
       },
       "default_macros": {
@@ -268,7 +271,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-11-30T00:11:31Z"
+          "timestamp": "2026-11-30T00:39:39Z"
         },
         "optional": []
       },
@@ -333,20 +336,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.011111111111111112
+            "used_h": 0.07166666666666684
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.011111111111111112
+            "used_h": 0.07166666666666684
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.011111111111111112
+            "used_h": 0.07166666666666684
           }
         },
-        "total_h": 0.011111111111111112
+        "total_h": 0.07166666666666684
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -495,7 +498,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.0158171653747559
+        "heat_rate": 1.0013011693954468
       },
       "heater_bed": {
         "heat_rate": 5.9064717292785645
