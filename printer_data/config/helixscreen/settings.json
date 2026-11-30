@@ -9,7 +9,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 12709.4501953125,
+      "rate": 14838.138671875,
       "version": "1.1.1 (334379d)"
     },
     "gcode_render_mode": 0,
@@ -197,8 +197,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"tower_with_seam_ABS_9m41s.gcode\",\"job_id\":\"00004F\",\"object_height\":51.0,\"start_time\":1795991171.8653367}",
-        "outlines": "{\"filename\":\"tower_with_seam_ABS_9m41s.gcode\",\"objects\":[[[217.9,59.9],[217.9,129.3],[287.4,129.3],[287.4,59.9]]]}"
+        "last_occupied": "{\"filename\":\"tower_with_seam_ABS_11m9s.gcode\",\"job_id\":\"000050\",\"object_height\":51.0,\"start_time\":1795999093.7556765}",
+        "outlines": "{\"filename\":\"tower_with_seam_ABS_11m9s.gcode\",\"objects\":[[[140.0,175.0],[175.0,140.0],[210.0,175.0],[210.0,209.8],[175.0,210.0],[140.0,209.8],[140.0,175.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -268,7 +268,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-11-29T21:51:44Z"
+          "timestamp": "2026-11-30T00:11:31Z"
         },
         "optional": []
       },
