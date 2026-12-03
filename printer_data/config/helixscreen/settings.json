@@ -9,7 +9,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 78634.1953125,
+      "rate": 40923.8828125,
       "version": "1.1.1 (334379d)"
     },
     "gcode_render_mode": 0,
@@ -55,15 +55,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 166
-        },
-        "temp_bucket": 1,
-        "timestamp": 1793329560,
-        "total": 724,
-        "window": 1
-      },
-      {
-        "phases": {
           "BED_MESH": 195
         },
         "temp_bucket": 1,
@@ -96,49 +87,6 @@
         "temp_bucket": 1,
         "timestamp": 1795060449,
         "total": 802,
-        "window": 1
-      },
-      {
-        "phases": {
-          "BED_MESH": 193
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795469585,
-        "total": 390,
-        "window": 1
-      },
-      {
-        "heating": 230,
-        "phases": {
-          "BED_MESH": 103,
-          "QGL": 27
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795991598,
-        "total": 426,
-        "window": 1
-      },
-      {
-        "heating": 224,
-        "phases": {
-          "BED_MESH": 81,
-          "HOMING": 37,
-          "QGL": 27
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795999951,
-        "total": 459,
-        "window": 1
-      },
-      {
-        "heating": 172,
-        "phases": {
-          "BED_MESH": 59,
-          "QGL": 42
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796055299,
-        "total": 414,
         "window": 1
       },
       {
@@ -208,6 +156,62 @@
         "timestamp": 1796182222,
         "total": 529,
         "window": 1
+      },
+      {
+        "heating": 226,
+        "phases": {
+          "BED_MESH": 91,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796241400,
+        "total": 445,
+        "window": 1
+      },
+      {
+        "heating": 239,
+        "phases": {
+          "BED_MESH": 113,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796252823,
+        "total": 482,
+        "window": 1
+      },
+      {
+        "heating": 225,
+        "phases": {
+          "BED_MESH": 116,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796267123,
+        "total": 458,
+        "window": 1
+      },
+      {
+        "heating": 574,
+        "phases": {
+          "BED_MESH": 47,
+          "QGL": 27
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796308466,
+        "total": 661,
+        "window": 1
+      },
+      {
+        "heating": 227,
+        "phases": {
+          "BED_MESH": 90,
+          "HOMING": 78,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796310074,
+        "total": 646,
+        "window": 1
       }
     ]
   },
@@ -217,8 +221,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"cartographer-xol-mount-for-a4t_ABS_54m15s.gcode\",\"job_id\":\"00005B\",\"object_height\":28.4,\"start_time\":1796181692.0851736}",
-        "outlines": "{\"filename\":\"cartographer-xol-mount-for-a4t_ABS_54m15s.gcode\",\"objects\":[[[167.5,162.6],[168.2,162.1],[209.1,162.1],[209.8,162.6],[209.8,175.4],[206.0,177.6],[202.2,179.3],[174.8,179.2],[171.3,177.6],[167.5,175.4],[167.5,162.6]],[[167.5,145.9],[172.9,143.0],[175.1,142.1],[202.5,142.2],[204.4,143.0],[209.8,145.9],[209.8,158.7],[209.2,159.1],[168.2,159.1],[167.5,158.7],[167.5,145.9]],[[167.5,182.7],[167.9,182.3],[209.4,182.3],[209.8,182.7],[209.8,198.1],[207.2,200.1],[191.3,207.4],[189.1,207.9],[187.5,207.8],[186.0,207.4],[170.1,200.1],[167.5,198.1],[167.5,182.7]],[[140.2,186.8],[140.2,159.8],[140.5,159.0],[140.9,158.8],[162.3,158.8],[163.4,159.0],[164.3,159.5],[164.5,159.8],[164.5,186.8],[164.4,187.0],[163.5,187.5],[162.4,187.8],[140.9,187.8],[140.4,187.5],[140.2,186.8]]]}"
+        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h40m.gcode\",\"job_id\":\"000060\",\"object_height\":23.0,\"start_time\":1796309427.9371893}",
+        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h40m.gcode\",\"objects\":[[[121.5,255.8],[121.5,94.0],[121.7,92.5],[122.3,91.2],[123.2,90.3],[124.1,89.6],[125.3,89.1],[126.5,89.0],[223.5,89.0],[225.0,89.2],[226.3,89.8],[227.2,90.7],[227.9,91.6],[228.4,92.8],[228.5,94.0],[228.5,256.0],[228.3,257.5],[227.7,258.8],[226.8,259.7],[225.9,260.4],[224.7,260.9],[223.5,261.0],[126.5,261.0],[124.6,260.6],[123.0,259.5],[122.3,258.8],[121.8,257.8],[121.5,255.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -288,7 +292,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-01T21:33:17Z"
+          "timestamp": "2026-12-03T14:50:14Z"
         },
         "optional": []
       },
@@ -353,20 +357,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.583333333334268
+            "used_h": 11.099722222214611
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.583333333334268
+            "used_h": 11.099722222214611
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.583333333334268
+            "used_h": 11.099722222214611
           }
         },
-        "total_h": 6.583333333334268
+        "total_h": 11.099722222214611
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -516,10 +520,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.0758910179138184
+        "heat_rate": 1.0677651166915894
       },
       "heater_bed": {
-        "heat_rate": 8.6757173538208
+        "heat_rate": 12.934487342834473
       }
     }
   },
