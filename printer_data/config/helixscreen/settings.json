@@ -53,8 +53,8 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "1.4.3",
-    "restarted_for_reported": "1.4.2"
+    "restarted_for_bundled": "",
+    "restarted_for_reported": ""
   },
   "print_start_history": {
     "entries": [
@@ -297,7 +297,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-05T01:41:49Z"
+          "timestamp": "2026-12-05T15:11:01Z"
         },
         "optional": []
       },
