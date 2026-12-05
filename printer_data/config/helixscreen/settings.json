@@ -1,6 +1,6 @@
 {
   "active_printer_id": "default",
-  "config_version": 35,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "bed_mesh_render_mode": 0,
@@ -9,15 +9,15 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 43384.32421875,
-      "version": "1.1.1 (334379d)"
+      "rate": 30598.287109375,
+      "version": "1.1.2 (c778a89)"
     },
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/1024x600/32bpp",
-      "frame_ms": 6.37842,
-      "passed": false,
-      "version": "1.1.1 (334379d)"
+      "frame_ms": 3.989132,
+      "passed": true,
+      "version": "1.1.2 (c778a89)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -50,6 +50,11 @@
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 2
+  },
+  "plugin_self_heal": {
+    "relinked_for": "",
+    "restarted_for_bundled": "1.4.3",
+    "restarted_for_reported": "1.4.2"
   },
   "print_start_history": {
     "entries": [
@@ -87,18 +92,6 @@
         "temp_bucket": 1,
         "timestamp": 1795060449,
         "total": 802,
-        "window": 1
-      },
-      {
-        "heating": 248,
-        "phases": {
-          "BED_MESH": 105,
-          "HOMING": 58,
-          "QGL": 27
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796097853,
-        "total": 665,
         "window": 1
       },
       {
@@ -212,6 +205,18 @@
         "timestamp": 1796342643,
         "total": 478,
         "window": 1
+      },
+      {
+        "heating": 226,
+        "phases": {
+          "BED_MESH": 165,
+          "PURGING": 160,
+          "QGL": 27
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796395875,
+        "total": 621,
+        "window": 1
       }
     ]
   },
@@ -221,8 +226,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h40m.gcode\",\"job_id\":\"000063\",\"object_height\":23.0,\"start_time\":1796342165.8766444}",
-        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h40m.gcode\",\"objects\":[[[121.5,255.8],[121.5,94.0],[121.7,92.5],[122.3,91.2],[123.2,90.3],[124.1,89.6],[125.3,89.1],[126.5,89.0],[223.5,89.0],[225.0,89.2],[226.3,89.8],[227.2,90.7],[227.9,91.6],[228.4,92.8],[228.5,94.0],[228.5,256.0],[228.3,257.5],[227.7,258.8],[226.8,259.7],[225.9,260.4],[224.7,260.9],[223.5,261.0],[126.5,261.0],[124.6,260.6],[123.0,259.5],[122.3,258.8],[121.8,257.8],[121.5,255.8]]]}"
+        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h37m.gcode\",\"job_id\":\"000067\",\"object_height\":23.0,\"start_time\":1796408278.3938816}",
+        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_2h37m.gcode\",\"objects\":[[[121.5,255.8],[121.5,94.0],[121.7,92.5],[122.3,91.2],[123.2,90.3],[124.1,89.6],[125.3,89.1],[126.5,89.0],[223.5,89.0],[225.0,89.2],[226.3,89.8],[227.2,90.7],[227.9,91.6],[228.4,92.8],[228.5,94.0],[228.5,256.0],[228.3,257.5],[227.7,258.8],[226.8,259.7],[225.9,260.4],[224.7,260.9],[223.5,261.0],[126.5,261.0],[124.6,260.6],[123.0,259.5],[122.3,258.8],[121.8,257.8],[121.5,255.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -292,7 +297,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-04T02:46:33Z"
+          "timestamp": "2026-12-05T01:41:49Z"
         },
         "optional": []
       },
@@ -357,20 +362,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 14.057499999983396
+            "used_h": 14.422222222204509
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 14.057499999983396
+            "used_h": 14.422222222204509
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 14.057499999983396
+            "used_h": 14.422222222204509
           }
         },
-        "total_h": 14.057499999983396
+        "total_h": 14.422222222204509
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -496,6 +501,12 @@
       "printer_image": "shipped:voron-v2",
       "printer_name": "voron 2.4",
       "probe_sensors": {},
+      "remote_screen": {
+        "control": true,
+        "enabled": true,
+        "webcam": false
+      },
+      "remote_screen_webcam_uid": "",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
@@ -505,7 +516,7 @@
       "z_movement_style": 2,
       "z_offset": {
         "save_mode": 1,
-        "step_index": 2
+        "step_index": 0
       }
     },
     "show_printer_switcher": false
@@ -520,7 +531,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.0792713165283203
+        "heat_rate": 1.1196568012237549
       },
       "heater_bed": {
         "heat_rate": 10.443390846252441
