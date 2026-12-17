@@ -297,7 +297,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-05T15:11:01Z"
+          "timestamp": "2026-12-17T19:02:46Z"
         },
         "optional": []
       },
@@ -382,7 +382,7 @@
       "moonraker_port": 7125,
       "panel_widgets": {
         "home": {
-          "grid": "16x10",
+          "grid": "12x10",
           "main_page_index": 0,
           "next_page_id": 2,
           "pages": [
@@ -391,7 +391,7 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 4,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "printer_image",
                   "row": 0,
@@ -399,30 +399,30 @@
                 },
                 {
                   "col": 0,
-                  "colspan": 6,
+                  "colspan": 5,
                   "enabled": true,
                   "id": "print_status",
                   "row": 5,
                   "rowspan": 5
                 },
                 {
-                  "col": 4,
-                  "colspan": 6,
+                  "col": 3,
+                  "colspan": 5,
                   "enabled": true,
                   "id": "tips",
                   "row": 0,
                   "rowspan": 5
                 },
                 {
-                  "col": 6,
-                  "colspan": 2,
+                  "col": 5,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "temperature",
                   "row": 5,
                   "rowspan": 3
                 },
                 {
-                  "col": 12,
+                  "col": 9,
                   "colspan": 2,
                   "enabled": true,
                   "id": "tool_switcher",
@@ -430,7 +430,7 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "config": {
                     "led": "all"
@@ -441,15 +441,15 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 10,
-                  "colspan": 2,
+                  "col": 8,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "fan_stack",
                   "row": 5,
                   "rowspan": 3
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "filament",
@@ -457,24 +457,24 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 10,
-                  "colspan": 2,
+                  "col": 8,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "notifications",
                   "row": 8,
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
-                  "colspan": 2,
+                  "col": 5,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "bed_temperature",
                   "row": 8,
                   "rowspan": 2
                 },
                 {
-                  "col": 12,
-                  "colspan": 4,
+                  "col": 9,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "clock",
                   "row": 0,
@@ -487,7 +487,7 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 16,
+                  "colspan": 12,
                   "enabled": true,
                   "id": "gcode_console",
                   "row": 0,
@@ -495,7 +495,124 @@
                 }
               ]
             }
-          ]
+          ],
+          "parked_grids": {
+            "16x10": {
+              "main_page_index": 0,
+              "next_page_id": 2,
+              "pages": [
+                {
+                  "id": "main",
+                  "widgets": [
+                    {
+                      "col": 0,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "printer_image",
+                      "row": 0,
+                      "rowspan": 5
+                    },
+                    {
+                      "col": 0,
+                      "colspan": 6,
+                      "enabled": true,
+                      "id": "print_status",
+                      "row": 5,
+                      "rowspan": 5
+                    },
+                    {
+                      "col": 4,
+                      "colspan": 6,
+                      "enabled": true,
+                      "id": "tips",
+                      "row": 0,
+                      "rowspan": 5
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "temperature",
+                      "row": 5,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 12,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "tool_switcher",
+                      "row": 5,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 8,
+                      "colspan": 2,
+                      "config": {
+                        "led": "all"
+                      },
+                      "enabled": true,
+                      "id": "led",
+                      "row": 5,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 10,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "fan_stack",
+                      "row": 5,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 8,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "filament",
+                      "row": 8,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 10,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "notifications",
+                      "row": 8,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "bed_temperature",
+                      "row": 8,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 12,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "clock",
+                      "row": 0,
+                      "rowspan": 5
+                    }
+                  ]
+                },
+                {
+                  "id": "page_1",
+                  "widgets": [
+                    {
+                      "col": 0,
+                      "colspan": 16,
+                      "enabled": true,
+                      "id": "gcode_console",
+                      "row": 0,
+                      "rowspan": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         }
       },
       "printer_image": "shipped:voron-v2",
