@@ -15,9 +15,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/1024x600/32bpp",
-      "frame_ms": 3.989132,
+      "frame_ms": 4.049721,
       "passed": true,
-      "version": "1.1.2 (c778a89)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -53,8 +53,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "",
-    "restarted_for_reported": ""
+    "restarted_for_bundled": "1.4.5",
+    "restarted_for_reported": "1.4.3",
+    "restarted_moonraker": "e5ace998-5564-4574-834f-215cd42abc4f/33129@11563"
   },
   "print_start_history": {
     "entries": [
@@ -297,7 +298,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-17T19:02:46Z"
+          "timestamp": "2026-12-18T13:37:39Z"
         },
         "optional": []
       },
@@ -382,7 +383,7 @@
       "moonraker_port": 7125,
       "panel_widgets": {
         "home": {
-          "grid": "12x10",
+          "grid": "16x10",
           "main_page_index": 0,
           "next_page_id": 2,
           "pages": [
@@ -391,7 +392,7 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 3,
+                  "colspan": 4,
                   "enabled": true,
                   "id": "printer_image",
                   "row": 0,
@@ -399,30 +400,30 @@
                 },
                 {
                   "col": 0,
-                  "colspan": 5,
+                  "colspan": 6,
                   "enabled": true,
                   "id": "print_status",
                   "row": 5,
                   "rowspan": 5
                 },
                 {
-                  "col": 3,
-                  "colspan": 5,
+                  "col": 4,
+                  "colspan": 6,
                   "enabled": true,
                   "id": "tips",
                   "row": 0,
                   "rowspan": 5
                 },
                 {
-                  "col": 5,
-                  "colspan": 1,
+                  "col": 6,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "temperature",
                   "row": 5,
                   "rowspan": 3
                 },
                 {
-                  "col": 9,
+                  "col": 12,
                   "colspan": 2,
                   "enabled": true,
                   "id": "tool_switcher",
@@ -430,7 +431,7 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "config": {
                     "led": "all"
@@ -441,15 +442,15 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 8,
-                  "colspan": 1,
+                  "col": 10,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "fan_stack",
                   "row": 5,
                   "rowspan": 3
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "enabled": true,
                   "id": "filament",
@@ -457,24 +458,24 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
-                  "colspan": 1,
+                  "col": 10,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "notifications",
                   "row": 8,
                   "rowspan": 2
                 },
                 {
-                  "col": 5,
-                  "colspan": 1,
+                  "col": 6,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "bed_temperature",
                   "row": 8,
                   "rowspan": 2
                 },
                 {
-                  "col": 9,
-                  "colspan": 3,
+                  "col": 12,
+                  "colspan": 4,
                   "enabled": true,
                   "id": "clock",
                   "row": 0,
@@ -487,7 +488,7 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 12,
+                  "colspan": 16,
                   "enabled": true,
                   "id": "gcode_console",
                   "row": 0,
@@ -497,7 +498,7 @@
             }
           ],
           "parked_grids": {
-            "16x10": {
+            "12x10": {
               "main_page_index": 0,
               "next_page_id": 2,
               "pages": [
@@ -506,7 +507,7 @@
                   "widgets": [
                     {
                       "col": 0,
-                      "colspan": 4,
+                      "colspan": 3,
                       "enabled": true,
                       "id": "printer_image",
                       "row": 0,
@@ -514,30 +515,30 @@
                     },
                     {
                       "col": 0,
-                      "colspan": 6,
+                      "colspan": 5,
                       "enabled": true,
                       "id": "print_status",
                       "row": 5,
                       "rowspan": 5
                     },
                     {
-                      "col": 4,
-                      "colspan": 6,
+                      "col": 3,
+                      "colspan": 5,
                       "enabled": true,
                       "id": "tips",
                       "row": 0,
                       "rowspan": 5
                     },
                     {
-                      "col": 6,
-                      "colspan": 2,
+                      "col": 5,
+                      "colspan": 1,
                       "enabled": true,
                       "id": "temperature",
                       "row": 5,
                       "rowspan": 3
                     },
                     {
-                      "col": 12,
+                      "col": 9,
                       "colspan": 2,
                       "enabled": true,
                       "id": "tool_switcher",
@@ -545,7 +546,7 @@
                       "rowspan": 3
                     },
                     {
-                      "col": 8,
+                      "col": 6,
                       "colspan": 2,
                       "config": {
                         "led": "all"
@@ -556,15 +557,15 @@
                       "rowspan": 3
                     },
                     {
-                      "col": 10,
-                      "colspan": 2,
+                      "col": 8,
+                      "colspan": 1,
                       "enabled": true,
                       "id": "fan_stack",
                       "row": 5,
                       "rowspan": 3
                     },
                     {
-                      "col": 8,
+                      "col": 6,
                       "colspan": 2,
                       "enabled": true,
                       "id": "filament",
@@ -572,24 +573,24 @@
                       "rowspan": 2
                     },
                     {
-                      "col": 10,
-                      "colspan": 2,
+                      "col": 8,
+                      "colspan": 1,
                       "enabled": true,
                       "id": "notifications",
                       "row": 8,
                       "rowspan": 2
                     },
                     {
-                      "col": 6,
-                      "colspan": 2,
+                      "col": 5,
+                      "colspan": 1,
                       "enabled": true,
                       "id": "bed_temperature",
                       "row": 8,
                       "rowspan": 2
                     },
                     {
-                      "col": 12,
-                      "colspan": 4,
+                      "col": 9,
+                      "colspan": 3,
                       "enabled": true,
                       "id": "clock",
                       "row": 0,
@@ -602,7 +603,7 @@
                   "widgets": [
                     {
                       "col": 0,
-                      "colspan": 16,
+                      "colspan": 12,
                       "enabled": true,
                       "id": "gcode_console",
                       "row": 0,
