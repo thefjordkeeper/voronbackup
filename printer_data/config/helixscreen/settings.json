@@ -9,7 +9,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 38416.5859375,
+      "rate": 46157.8046875,
       "version": "1.1.4 (fc308b7)"
     },
     "gcode_render_mode": 0,
@@ -104,17 +104,6 @@
         "temp_bucket": 1,
         "timestamp": 1796308466,
         "total": 661,
-        "window": 1
-      },
-      {
-        "heating": 218,
-        "phases": {
-          "BED_MESH": 31,
-          "QGL": 41
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796334009,
-        "total": 393,
         "window": 1
       },
       {
@@ -221,6 +210,17 @@
         "timestamp": 1797873772,
         "total": 610,
         "window": 1
+      },
+      {
+        "heating": 239,
+        "phases": {
+          "BED_MESH": 69,
+          "QGL": 26
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797894026,
+        "total": 490,
+        "window": 1
       }
     ]
   },
@@ -230,7 +230,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"A4T Cowling - Chube-Compact [xol-carriage]_ABS_4h59m.gcode\",\"job_id\":\"00007C\",\"object_height\":53.75,\"start_time\":1797892065.2728076}",
+        "last_occupied": "{\"filename\":\"A4T Cowling - Chube-Compact [xol-carriage]_ABS_4h59m.gcode\",\"job_id\":\"00007D\",\"object_height\":53.75,\"start_time\":1797893535.8568988}",
         "outlines": "{\"filename\":\"A4T Cowling - Chube-Compact [xol-carriage]_ABS_4h59m.gcode\",\"objects\":[[[133.1,169.4],[134.1,160.8],[134.4,160.1],[135.2,159.3],[143.7,153.1],[163.7,143.9],[175.3,143.9],[176.1,144.0],[214.4,165.2],[215.3,165.8],[216.1,166.8],[216.7,168.2],[216.9,169.5],[216.9,205.5],[216.8,206.6],[216.5,207.6],[215.6,208.9],[214.4,209.9],[176.1,232.2],[175.3,232.4],[164.3,232.4],[163.4,232.3],[143.7,222.3],[135.2,216.2],[134.3,215.0],[133.1,206.0],[133.1,169.4]],[[180.5,134.0],[180.7,133.5],[195.0,119.2],[201.9,117.6],[202.7,117.7],[203.4,118.1],[216.4,131.2],[216.8,131.8],[216.9,132.4],[215.3,139.5],[201.0,153.8],[200.5,154.0],[200.0,153.8],[180.7,134.5],[180.5,134.0]]]}"
       },
       "default_macros": {
@@ -301,7 +301,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-21T22:23:19Z"
+          "timestamp": "2026-12-22T13:38:09Z"
         },
         "optional": []
       },
@@ -366,20 +366,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 39.07972222218656
+            "used_h": 44.168333333249656
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 39.07972222218656
+            "used_h": 44.168333333249656
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 39.07972222218656
+            "used_h": 44.168333333249656
           }
         },
-        "total_h": 39.07972222218656
+        "total_h": 44.168333333249656
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -652,7 +652,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.119598627090454
+        "heat_rate": 1.170538067817688
       },
       "heater_bed": {
         "heat_rate": 6.558639049530029
