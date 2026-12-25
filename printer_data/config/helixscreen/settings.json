@@ -9,8 +9,8 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 37676.55078125,
-      "version": "1.1.5 (7304fe2)"
+      "rate": 38492.3125,
+      "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
     "glass_probe": {
@@ -53,9 +53,9 @@
   },
   "plugin_self_heal": {
     "relinked_for": "",
-    "restarted_for_bundled": "",
-    "restarted_for_reported": "",
-    "restarted_moonraker": ""
+    "restarted_for_bundled": "1.4.6",
+    "restarted_for_reported": "1.4.5",
+    "restarted_moonraker": "90374e7d-d1d4-4efa-8f18-f0783dadcb15/357965@5634573"
   },
   "print_start_history": {
     "entries": [
@@ -228,8 +228,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h18m.gcode\",\"job_id\":\"000087\",\"object_height\":23.9,\"start_time\":1798066536.086694}",
-        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h18m.gcode\",\"objects\":[[[111.2,146.5],[111.4,145.2],[124.4,91.8],[125.0,90.3],[126.2,89.1],[127.2,88.4],[128.4,88.1],[129.6,88.0],[130.4,88.1],[169.3,97.6],[170.8,98.3],[172.0,99.4],[172.5,100.0],[173.0,101.2],[173.1,102.4],[173.1,103.2],[167.9,126.6],[166.0,134.4],[159.8,157.5],[159.1,158.9],[158.2,159.8],[157.5,160.3],[156.4,160.7],[155.6,160.9],[154.3,160.8],[115.0,151.3],[113.5,150.6],[112.3,149.5],[111.5,148.1],[111.2,146.5]]]}"
+        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h10m.gcode\",\"job_id\":\"00008D\",\"object_height\":23.9,\"start_time\":1798157915.4721625}",
+        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h10m.gcode\",\"objects\":[[[144.1,153.0],[144.3,151.4],[145.1,149.9],[146.4,148.8],[147.9,148.2],[187.1,138.6],[188.4,138.6],[189.2,138.7],[190.3,139.2],[191.0,139.6],[191.9,140.5],[192.7,142.0],[198.8,165.1],[200.7,172.8],[205.9,196.2],[205.9,197.0],[205.8,198.3],[205.3,199.4],[204.9,200.1],[203.6,201.2],[202.1,201.8],[163.3,211.3],[162.4,211.4],[161.2,211.4],[160.0,211.0],[159.0,210.4],[157.9,209.2],[157.2,207.6],[144.2,154.2],[144.1,153.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -299,7 +299,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-23T22:24:45Z"
+          "timestamp": "2026-12-24T23:43:07Z"
         },
         "optional": []
       },
