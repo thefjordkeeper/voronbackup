@@ -291,7 +291,10 @@
             "heater_bed",
             "extruder"
           ],
-          "leds": [],
+          "leds": [
+            "output_pin rled",
+            "neopixel downdraft_leds"
+          ],
           "sensors": [
             "temperature_sensor EBB36",
             "temperature_sensor beacon_coil",
@@ -299,7 +302,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-26T03:27:45Z"
+          "timestamp": "2026-12-27T17:33:38Z"
         },
         "optional": []
       },
