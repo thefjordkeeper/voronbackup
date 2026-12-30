@@ -8,15 +8,15 @@
     "dim_sec": 600,
     "drm_device": "",
     "gcode_3d_rate": {
-      "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 38492.3125,
+      "board": "unknown/4c/100bm/1024x768/32bpp",
+      "rate": 58745.83203125,
       "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
     "glass_probe": {
-      "board": "egl/4c/100bm/1024x600/32bpp",
-      "frame_ms": 3.989814,
-      "passed": true,
+      "board": "drm/4c/100bm/1024x768/32bpp",
+      "frame_ms": 7.267378,
+      "passed": false,
       "version": "1.1.6 (0cae726)"
     },
     "gpu_3d_blocked": false,
@@ -228,7 +228,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h10m.gcode\",\"job_id\":\"00008D\",\"object_height\":23.9,\"start_time\":1798157915.4721625}",
+        "last_occupied": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"job_id\":\"000096\",\"object_height\":61.96,\"start_time\":1798572545.1351202}",
         "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h10m.gcode\",\"objects\":[[[144.1,153.0],[144.3,151.4],[145.1,149.9],[146.4,148.8],[147.9,148.2],[187.1,138.6],[188.4,138.6],[189.2,138.7],[190.3,139.2],[191.0,139.6],[191.9,140.5],[192.7,142.0],[198.8,165.1],[200.7,172.8],[205.9,196.2],[205.9,197.0],[205.8,198.3],[205.3,199.4],[204.9,200.1],[203.6,201.2],[202.1,201.8],[163.3,211.3],[162.4,211.4],[161.2,211.4],[160.0,211.0],[159.0,210.4],[157.9,209.2],[157.2,207.6],[144.2,154.2],[144.1,153.0]]]}"
       },
       "default_macros": {
@@ -304,7 +304,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-28T17:17:00Z"
+          "timestamp": "2026-12-30T02:11:06Z"
         },
         "optional": []
       },
