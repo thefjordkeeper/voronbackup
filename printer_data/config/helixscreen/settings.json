@@ -8,8 +8,8 @@
     "dim_sec": 600,
     "drm_device": "",
     "gcode_3d_rate": {
-      "board": "unknown/4c/100bm/1024x768/32bpp",
-      "rate": 58745.83203125,
+      "board": "unknown/4c/100bm/1024x600/32bpp",
+      "rate": 51705.2265625,
       "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
@@ -104,18 +104,6 @@
         "temp_bucket": 1,
         "timestamp": 1796308466,
         "total": 661,
-        "window": 1
-      },
-      {
-        "heating": 276,
-        "phases": {
-          "BED_MESH": 83,
-          "HOMING": 33,
-          "QGL": 26
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797692532,
-        "total": 640,
         "window": 1
       },
       {
@@ -219,6 +207,17 @@
         "timestamp": 1798044296,
         "total": 526,
         "window": 1
+      },
+      {
+        "heating": 223,
+        "phases": {
+          "BED_MESH": 51,
+          "QGL": 25
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798662241,
+        "total": 470,
+        "window": 1
       }
     ]
   },
@@ -228,8 +227,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"job_id\":\"000096\",\"object_height\":61.96,\"start_time\":1798572545.1351202}",
-        "outlines": "{\"filename\":\"BTTHDMI7-MOUNTWITHARMS_ABS_1h10m.gcode\",\"objects\":[[[144.1,153.0],[144.3,151.4],[145.1,149.9],[146.4,148.8],[147.9,148.2],[187.1,138.6],[188.4,138.6],[189.2,138.7],[190.3,139.2],[191.0,139.6],[191.9,140.5],[192.7,142.0],[198.8,165.1],[200.7,172.8],[205.9,196.2],[205.9,197.0],[205.8,198.3],[205.3,199.4],[204.9,200.1],[203.6,201.2],[202.1,201.8],[163.3,211.3],[162.4,211.4],[161.2,211.4],[160.0,211.0],[159.0,210.4],[157.9,209.2],[157.2,207.6],[144.2,154.2],[144.1,153.0]]]}"
+        "last_occupied": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"job_id\":\"00009C\",\"object_height\":61.96,\"start_time\":1798656511.935748}",
+        "outlines": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"objects\":[[[85.0,125.0],[265.0,125.0],[265.0,225.0],[85.0,225.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -304,7 +303,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-30T02:11:06Z"
+          "timestamp": "2026-12-30T18:39:35Z"
         },
         "optional": []
       },
@@ -655,7 +654,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.2003010511398315
+        "heat_rate": 1.0424354076385498
       },
       "heater_bed": {
         "heat_rate": 6.773587226867676
