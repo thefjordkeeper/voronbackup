@@ -9,7 +9,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/1024x600/32bpp",
-      "rate": 51705.2265625,
+      "rate": 13857.3115234375,
       "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
@@ -227,7 +227,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"job_id\":\"00009C\",\"object_height\":61.96,\"start_time\":1798656511.935748}",
+        "last_occupied": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"job_id\":\"0000A1\",\"object_height\":61.96,\"start_time\":1798669667.3352234}",
         "outlines": "{\"filename\":\"SpeedTestStructure_ABS_30m47s.gcode\",\"objects\":[[[85.0,125.0],[265.0,125.0],[265.0,225.0],[85.0,225.0]]]}"
       },
       "default_macros": {
@@ -303,7 +303,7 @@
             "tmc5160 stepper_y",
             "temperature_sensor Pi"
           ],
-          "timestamp": "2026-12-30T18:39:35Z"
+          "timestamp": "2026-12-30T22:56:35Z"
         },
         "optional": []
       },
